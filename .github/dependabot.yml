@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directories:
+      - "/"
+      - "/example/js"
+      - "/example/react"
+    schedule:
+      interval: weekly
+    # 0 turns off version updates only; security updates keep opening
+    open-pull-requests-limit: 0
+    groups:
+      security:
+        applies-to: security-updates
+        patterns:
+          - "*"
